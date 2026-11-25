@@ -8,7 +8,7 @@ package bug3;
  */
 public class MyThread implements Runnable {
     static final String a = "LOCK";
-    static final String b = "LOCK";
+    static final String b = "LOCK1"; // java considera cheia obiectului string-ul acesta, deci daca avem in doua locuri acelasi string, asta reprezinta o singura cheie
     int id;
     static int value = 0;
 

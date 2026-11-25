@@ -5,6 +5,8 @@ package bug2;
  *
  * There is nothing to modify for this example. Just explain why we do NOT
  * have a deadlock.
+ *
+ * nu exista deadlock pt ca lock-urile sunt reentrante, deci threadul care are lock-ul il poate lua din nou
  */
 public class MyThread implements Runnable {
     static int i;

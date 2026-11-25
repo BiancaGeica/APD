@@ -7,8 +7,8 @@ import java.util.concurrent.atomic.AtomicInteger;
 public class Main {
 
 	public static void main(String[] args) {
-		AtomicInteger inQueue = new AtomicInteger(0);
-		ExecutorService tpe = Executors.newFixedThreadPool(4);
+		AtomicInteger inQueue = new AtomicInteger(0); // initializare contor atomic
+		ExecutorService tpe = Executors.newFixedThreadPool(4); // initializare coada de task-uri
 
 		inQueue.incrementAndGet();
 		tpe.submit(new MyRunnable("files", tpe, inQueue));

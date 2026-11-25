@@ -3,9 +3,11 @@ package bug4;
 /**
  * Why doesn't this program end? (Hint: volatile)
  * Fix the problem changing a single line of code.
+ *
+ * volatile = se pune pe o variabila ca sa garanteze ca toate thread-urile vad mereu valoarea ei cea mai recenta
  */
 public class Main extends Thread {
-    boolean keepRunning = true;
+    volatile boolean keepRunning = true;
 
     public void run() {
         long count = 0;

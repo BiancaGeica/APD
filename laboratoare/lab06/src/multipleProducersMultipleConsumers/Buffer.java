@@ -1,13 +1,27 @@
 package multipleProducersMultipleConsumers;
+import java.util.concurrent.ArrayBlockingQueue;
 
 public class Buffer {
-	int value;
+	ArrayBlockingQueue<Integer> queue = new ArrayBlockingQueue<>(100);
 
 	void put(int value) {
-		this.value = value;
+		try {
+            queue.put(value);
+        } catch (InterruptedException e) {
+			e.printStackTrace();
+		}
 	}
 
 	int get() {
-		return value;
+		try {
+            int result = -1;
+			result = queue.take();
+
+			return result;
+        } catch (InterruptedException e) {
+			e.printStackTrace();
+		}
+
+		return -1;
 	}
 }

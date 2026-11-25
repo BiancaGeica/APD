@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="87ba6078-51af-43ad-a761-c787964ce899" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/laboratoare/lab07/src/task1/MyRunnable.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/laboratoare/lab05/src/oneProducerOneConsumer/Buffer.java" beforeDir="false" afterPath="$PROJECT_DIR$/laboratoare/lab05/src/oneProducerOneConsumer/Buffer.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/laboratoare/lab06/src/multipleProducersMultipleConsumers/Buffer.java" beforeDir="false" afterPath="$PROJECT_DIR$/laboratoare/lab06/src/multipleProducersMultipleConsumers/Buffer.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/laboratoare/lab06/src/synchronizationProblem/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/laboratoare/lab06/src/synchronizationProblem/Main.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/laboratoare/lab06/src/synchronizationProblem/MyThread.java" beforeDir="false" afterPath="$PROJECT_DIR$/laboratoare/lab06/src/synchronizationProblem/MyThread.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/laboratoare/lab07/src/sampleExecutorService/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/laboratoare/lab07/src/sampleExecutorService/Main.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/laboratoare/lab07/src/sampleExecutorService/MyRunnable.java" beforeDir="false" afterPath="$PROJECT_DIR$/laboratoare/lab07/src/sampleExecutorService/MyRunnable.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/laboratoare/lab07/src/task1/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/laboratoare/lab07/src/task1/Main.java" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0198110907721123" />
+      <entry key="MS500" value="1.632123680469578" />
+      <entry key="S2" value="2.5873831884431784" />
+      <entry key="S5" value="3.3962876843204146" />
+      <entry key="S10" value="5.02488516930746" />
+      <entry key="S30" value="11.874398282812512" />
+      <entry key="S60" value="19.120854867529598" />
+      <entry key="M2" value="27.545281668556928" />
+      <entry key="M5" value="40.89658453726496" />
+      <entry key="M10" value="58.62538268744415" />
+      <entry key="M15" value="72.05279892835006" />
+      <entry key="M30" value="94.42531200283297" />
+      <entry key="H1" value="111.03537525789032" />
+      <entry key="H2" value="121.24262552386068" />
+      <entry key="H4" value="126.91241901715914" />
+      <entry key="D1" value="131.95500547339694" />
+      <entry key="W1" value="132.8499518563841" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="3.392969719828111E-48" />
+      <entry key="MS500" value="3.2453142794890985E-10" />
+      <entry key="S2" value="0.00562976016416459" />
+      <entry key="S5" value="0.18460326890091647" />
+      <entry key="S10" value="0.6150765007545907" />
+      <entry key="S30" value="1.6686605631215565" />
+      <entry key="S60" value="2.5131245656249184" />
+      <entry key="M2" value="3.5905887830312415" />
+      <entry key="M5" value="6.2859075057568035" />
+      <entry key="M10" value="10.194719969640673" />
+      <entry key="M15" value="12.928745637280661" />
+      <entry key="M30" value="17.188299378064087" />
+      <entry key="H1" value="20.186698035274258" />
+      <entry key="H2" value="21.97757765982956" />
+      <entry key="H4" value="22.957888422353065" />
+      <entry key="D1" value="23.821845494518954" />
+      <entry key="W1" value="23.974437509784845" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.8304413651848974" />
+      <entry key="MS500" value="1.2540223026001145" />
+      <entry key="S2" value="2.185055140135929" />
+      <entry key="S5" value="3.2139154138982517" />
+      <entry key="S10" value="5.272047869377974" />
+      <entry key="S30" value="13.191484215360338" />
+      <entry key="S60" value="21.346997747586524" />
+      <entry key="M2" value="30.929071550204288" />
+      <entry key="M5" value="47.05657609316964" />
+      <entry key="M10" value="68.7281858745298" />
+      <entry key="M15" value="84.90593665950959" />
+      <entry key="M30" value="111.56405742842001" />
+      <entry key="H1" value="131.1929882466811" />
+      <entry key="H2" value="143.20434566833276" />
+      <entry key="H4" value="149.86201470351998" />
+      <entry key="D1" value="155.7754150069791" />
+      <entry key="W1" value="156.82418286541463" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 1,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3LuU3e9X2Ve7FcErPUJFk6WGZZ7" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.Main.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "git-widget-placeholder": "Lab1",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "/home/elena-bianca-geica/Desktop/APD",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "settings.editor.selected.configurable": "preferences.lookFeel"
+  }
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-ac68fc9d2b05-intellij.indexing.shared.core-IU-263.7307.353" />
+        <option value="bundled-js-predefined-d6986cc7102b-56aff7b04f6f-JavaScript-IU-263.7307.353" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="87ba6078-51af-43ad-a761-c787964ce899" name="Changes" comment="" />
+      <created>1794303248561</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1794303248561</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
