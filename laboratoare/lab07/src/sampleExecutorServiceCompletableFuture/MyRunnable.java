@@ -10,7 +10,7 @@ public class MyRunnable implements Runnable {
 	private final String path;
 	private final String filename;
 	private final AtomicInteger counter;
-	private final CompletableFuture<String> completableFuture;
+	private final CompletableFuture<String> completableFuture; // cutie in care se pune raspunsul curent
 
 	public MyRunnable(
 			ExecutorService tpe,
